@@ -3,14 +3,14 @@
 I’m a Data Scientist with 3+ years of experience in analytics, predictive modeling, and data-driven problem solving combining statistical depth with business intuition.
 
 I’ve delivered 10+ real-world projects improving marketing ROI, HR analytics, and customer segmentation for enterprise and consulting clients.
-Currently working at Great Learning as an Associate (Data Science) where I design, deploy, and deliver analytics-driven learning experiences for global teams.
+Currently working at Great Learning as an Assistant Manager - Data Science where I design, deploy, and deliver analytics-driven learning experiences for global teams.
 
 Alongside project delivery, I’ve led large-scale
 analytics enablement programs for global teams mentoring 1000+ professionals and strengthening their ability to build and operationalize
 ML solutions. I bring a blend of technical depth, problem-solving clarity, and client-facing communication to deliver actionable, businesscentric outcomes.
 
 Worked with Clients including **EY**, **NXP**, **EXL**, **Coforge**, **Wipro**, **LTIMindtree** , **HCL**, **Hindalco**, **Edgeverve**, **Centric**, etc. for Data Engineering and Machine Learning Tracks.
-To date, I’ve trained over **1000 learners** and delivered **500+ hours** of hands-on training.
+To date, I’ve trained over **1000 learners** and delivered **300+ hours** of hands-on training.
 
 ## Skills
 
@@ -36,9 +36,6 @@ To date, I’ve trained over **1000 learners** and delivered **500+ hours** of h
 - **Exploratory Data Analysis (EDA)**
 - **Databases**: MySQL
 
-### Data Engineering
-- **Data Warehousing**
-- **ETL & ELT**
 
 ## GitHub Stats
 ![Gajendra's GitHub stats](https://github-readme-stats.vercel.app/api?username=gajendrasharma-github&show_icons=true&theme=radical)![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gajendrasharma-github&layout=compact&theme=radical)
@@ -46,7 +43,7 @@ To date, I’ve trained over **1000 learners** and delivered **500+ hours** of h
 ## 🔗 Connect with Me
 
 You can reach out to me or view my profiles through these links:
-- [Portfolio](https://gajendra-sharma-trainer-8c61ig9.gamma.site/)
+- [Portfolio](https://sites.google.com/view/gajendra-portfolio/)
 - [LinkedIn](https://www.linkedin.com/in/gajendrasharma-work/)
 - [Medium](https://medium.com/@gajendrasharmawork)
 - [Kaggle](https://www.kaggle.com/gajendrasharma118)
