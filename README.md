@@ -1,53 +1,42 @@
-#### Welcome to my GitHub profile! 
+AI is easy to demo. Harder to deploy. Hardest to trust.  
+I build for the third category.
 
-I’m a Data Scientist with 3+ years of experience in analytics, predictive modeling, and data-driven problem solving combining statistical depth with business intuition.
+My work focuses on systems that retrieve precisely, answer responsibly, and behave predictably under constraints. Econometrics taught me that every model is an assumption under tension. I design with that tension in mind.
 
-I’ve delivered 10+ real-world projects improving marketing ROI, HR analytics, and customer segmentation for enterprise and consulting clients.
-Currently working at Great Learning as an Assistant Manager - Data Science where I design, deploy, and deliver analytics-driven learning experiences for global teams.
+Over the last 3+ years, I’ve built ML systems and LLM-powered applications across EdTech and e-commerce:
 
-Alongside project delivery, I’ve led large-scale
-analytics enablement programs for global teams mentoring 1000+ professionals and strengthening their ability to build and operationalize
-ML solutions. I bring a blend of technical depth, problem-solving clarity, and client-facing communication to deliver actionable, businesscentric outcomes.
+- Retrieval-Augmented Generation (RAG) systems  
+- Text-to-SQL conversational engines  
+- LLM-driven evaluation pipelines  
 
-Worked with Clients including **EY**, **NXP**, **EXL**, **Coforge**, **Wipro**, **LTIMindtree** , **HCL**, **Hindalco**, **Edgeverve**, **Centric**, etc. for Data Engineering and Machine Learning Tracks.
-To date, I’ve trained over **1000 learners** and delivered **300+ hours** of hands-on training.
+Designed to reduce manual effort and improve decision velocity.
 
-## Skills
+I’m most comfortable where problems are ambiguous and structure needs to be engineered.
 
-### Programming Languages & Tools
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQL](https://img.shields.io/badge/-SQL-000?&logo=MySQL&logoColor=4479A1)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=flat-square&logo=apachespark&logoColor=black)
+If you’re building AI that needs to work beyond the demo, we should talk.
 
 
 
-### Machine Learning & AI
-- **Supervised Learning:** Regression, Classification
-- **Unsupervised Learning:** Clustering, Dimensionality Reduction
+## ⚙️ Core Stack
 
-### Data Visualization
-- **Tools:** Matplotlib, Seaborn, Plotly
-- **Interactive Dashboards:** Streamlit
+### AI & LLM Systems
+![RAG](https://img.shields.io/badge/RAG-000000?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-121D33?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-005571?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### Data Processing & Analysis
-- **Web Scraping:** Selenium, BeautifulSoup
-- **Data Wrangling:** Pandas, NumPy
-- **Exploratory Data Analysis (EDA)**
-- **Databases**: MySQL
+### Programming & Data
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+
+### Deployment
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
 
-## GitHub Stats
-![Gajendra's GitHub stats](https://github-readme-stats.vercel.app/api?username=gajendrasharma-github&show_icons=true&theme=radical)![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gajendrasharma-github&layout=compact&theme=radical)
+## 🔗 Connect
 
-## 🔗 Connect with Me
-
-You can reach out to me or view my profiles through these links:
-- [Portfolio](https://sites.google.com/view/gajendra-portfolio/)
-- [LinkedIn](https://www.linkedin.com/in/gajendrasharma-work/)
-- [Medium](https://medium.com/@gajendrasharmawork)
-- [Kaggle](https://www.kaggle.com/gajendrasharma118)
-  
-Feel free to connect if you share similar interests, have collaboration opportunities, or just want to chat about Data Science and problem-solving!
-
-**📧Mail** : gajendrasharmawork@gmail.com
+🌐 [Portfolio](https://sites.google.com/view/gajendra-portfolio/)    💼 [LinkedIn](https://www.linkedin.com/in/gajendrasharma-work/)     ✍️ [Medium](https://medium.com/@gajendrasharmawork)     📊 [Kaggle](https://www.kaggle.com/gajendrasharma118)     📧 [Mail](gajendrasharmawork@gmail.com)
