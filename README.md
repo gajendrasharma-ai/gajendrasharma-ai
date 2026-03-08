@@ -1,21 +1,17 @@
-AI is easy to demo. Harder to deploy. Hardest to trust.  
+AI is easy to demo. Harder to deploy. Hardest to trust.
 I build for the third category.
 
-My work focuses on systems that retrieve precisely, answer responsibly, and behave predictably under constraints. Econometrics taught me that every model is an assumption under tension. I design with that tension in mind.
+Over 3+ years, I've designed and shipped production AI systems in EdTech and E-Commerce, not Jupyter notebooks, but systems that handle real users, real failure modes, and real stakes.
 
-Over the last 3+ years, I’ve built ML systems and LLM-powered applications across EdTech and e-commerce:
+What I've built:
+-  RAG-based study assistants (60% faster content discovery, 15% higher course completion)
+- Text-to-SQL conversational   analytics (80% reduction in report generation time)
+- LLM-based mentor quality   auditing (90% less manual QC)
+- ECCN Trade Compliance RAG   classifier (Recall@5 improved from 65% to 86.5%)
 
-- Retrieval-Augmented Generation (RAG) systems  
-- Text-to-SQL conversational engines  
-- LLM-driven evaluation pipelines  
+Tech stack I live in:   LangChain, LangGraph, CrewAI, FastAPI, FAISS, ChromaDB, Gemini, OpenAI, Python,   Docker, AWS.
 
-Designed to reduce manual effort and improve decision velocity.
-
-I’m most comfortable where problems are ambiguous and structure needs to be engineered.
-
-If you’re building AI that needs to work beyond the demo, we should talk.
-
-
+Currently at Great Learning as an AI Engineer where I'm building AI infrastructure that actually moves business metrics.
 
 ## ⚙️ Core Stack
 
