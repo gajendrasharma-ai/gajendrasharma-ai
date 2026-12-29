@@ -1,38 +1,36 @@
-AI is easy to demo. Harder to deploy. Hardest to trust.
-I build for the third category.
+# Gajendra Sharma | AI Architect
 
-Over 3+ years, I've designed and shipped production AI systems in EdTech and E-Commerce, not Jupyter notebooks, but systems that handle real users, real failure modes, and real stakes.
+**AI Architect at BigStep Technologies** · 5+ years across AI and data systems
 
-What I've built:
--  RAG-based study assistants (60% faster content discovery, 15% higher course completion)
-- Text-to-SQL conversational   analytics (80% reduction in report generation time)
-- LLM-based mentor quality   auditing (90% less manual QC)
-- ECCN Trade Compliance RAG   classifier (Recall@5 improved from 65% to 86.5%)
+I design production AI systems around the business outcome they need to deliver. My work spans problem definition, architecture, deployment, evaluation and monitoring, with a particular focus on agentic AI, RAG and LLM orchestration.
 
-Tech stack I live in:   LangChain, LangGraph, CrewAI, FastAPI, FAISS, ChromaDB, Gemini, OpenAI, Python,   Docker, AWS.
+A model can reason; the system still needs to enforce its boundaries. I design for evidence, deterministic controls, failure recovery, latency and cost.
 
-Currently at Great Learning as an AI Engineer where I'm building AI infrastructure that actually moves business metrics.
+## Selected work
 
-## ⚙️ Core Stack
+| System | Architecture and outcome |
+| :--- | :--- |
+| **Mortal** | Market intelligence using stateful agents and deterministic geospatial computation across 3.3M spatial records. Research turnaround went from 4 hours to under 3 minutes. |
+| **RoleLens** | Evidence-led hiring intelligence for GCCs, with versioned AI skills, tenant isolation and human approval. Poor-hire rates fell from 20% to 12%. |
+| **Multimodal cosmetic AI** | Safety-gated skin analysis and product discovery, with clinician verification for concerns. Analyzer-assisted add-to-cart rates rose from 12% to 22%. |
 
-### AI & LLM Systems
-![RAG](https://img.shields.io/badge/RAG-000000?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-121D33?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-005571?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+## Architecture & engineering
 
-### Programming & Data
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+- **AI systems:** Agentic AI, RAG, context engineering, LangGraph, LangChain, PydanticAI, Gemini and Claude.
+- **Reliability:** LLM evaluation, regression testing, LangSmith, observability, scoped tools and state management.
+- **Backend and data:** Python, TypeScript, SQL, FastAPI, NestJS, PostgreSQL/PostGIS, Pinecone and FAISS.
+- **Infrastructure:** AWS, GCP, Docker, Kubernetes, Terraform and CI/CD.
 
-### Deployment
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+## Public repositories
 
+- [ECCN trade-compliance RAG classifier](https://github.com/gajendrasharma-ai/ECCN-Trade-Compliance-RAG-Classification-System-)
+- [EdTech BI Copilot](https://github.com/gajendrasharma-ai/Edtech_BI_Copilot)
+- [Multi-agent content generation pipeline](https://github.com/gajendrasharma-ai/Multi-Agent-LinkedIn-Content-Generation-Pipeline)
 
-## 🔗 Connect
+Portfolio: [gajendrasharma.com](https://gajendrasharma.com).
 
-🌐 [Portfolio](https://sites.google.com/view/gajendra-portfolio/)    💼 [LinkedIn](https://www.linkedin.com/in/gajendrasharma-work/)     ✍️ [Medium](https://medium.com/@gajendrasharmawork)     📊 [Kaggle](https://www.kaggle.com/gajendrasharma118)     📧 [Mail](gajendrasharmawork@gmail.com)
+## Writing & contact
+
+I write about the production decisions behind reliable AI systems, including the [agent recovery experiment in TechFlows](https://medium.com/techflows/the-agent-stopped-at-10-30-the-receipt-arrived-at-10-31-c6c0e03891e2).
+
+[Portfolio](https://gajendrasharma.com) | [LinkedIn](https://www.linkedin.com/in/gajendrasharma-work/) | [Medium](https://medium.com/@gajendrasharmawork) | [Substack](https://substack.com/@gajendrasharma1)
