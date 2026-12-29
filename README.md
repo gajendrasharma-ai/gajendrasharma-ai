@@ -1,36 +1,37 @@
-# Gajendra Sharma | AI Architect
+<div align="center">
 
-**AI Architect at BigStep Technologies** · 5+ years across AI and data systems
+# Gajendra Sharma
 
-I design production AI systems around the business outcome they need to deliver. My work spans problem definition, architecture, deployment, evaluation and monitoring, with a particular focus on agentic AI, RAG and LLM orchestration.
+**AI Architect at BigStep Technologies**
 
-A model can reason; the system still needs to enforce its boundaries. I design for evidence, deterministic controls, failure recovery, latency and cost.
+*Building AI that holds up in production.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-173B61?style=for-the-badge&logo=vercel&logoColor=white)](https://gajendrasharma.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gajendrasharma-work/) [![Medium](https://img.shields.io/badge/Medium-20262D?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@gajendrasharmawork) [![Substack](https://img.shields.io/badge/Substack-A64619?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@gajendrasharma1)
+
+</div>
+
+I have 5+ years across AI and data systems. I design agentic AI, RAG and LLM-powered applications around measurable business outcomes, with a focus on what must be deterministic, how failure is recovered, and how reliability is proved.
 
 ## Selected work
 
-| System | Architecture and outcome |
-| :--- | :--- |
-| **Mortal** | Market intelligence using stateful agents and deterministic geospatial computation across 3.3M spatial records. Research turnaround went from 4 hours to under 3 minutes. |
-| **RoleLens** | Evidence-led hiring intelligence for GCCs, with versioned AI skills, tenant isolation and human approval. Poor-hire rates fell from 20% to 12%. |
-| **Multimodal cosmetic AI** | Safety-gated skin analysis and product discovery, with clinician verification for concerns. Analyzer-assisted add-to-cart rates rose from 12% to 22%. |
+| | System | Outcome |
+| :---: | :--- | :--- |
+| 🌏 | **Mortal** · Geospatial market intelligence across 3.3M records | **4 hours → under 3 minutes** research turnaround |
+| 🎯 | **RoleLens** · Evidence-led hiring, governed skills and 90-day readiness | **20% → 12%** poor-hire rate |
+| 🛡️ | **Multimodal cosmetic AI** · Safety-gated analysis and clinician verification | **12% → 22%** add-to-cart rate |
 
-## Architecture & engineering
+## My architecture toolkit
 
-- **AI systems:** Agentic AI, RAG, context engineering, LangGraph, LangChain, PydanticAI, Gemini and Claude.
-- **Reliability:** LLM evaluation, regression testing, LangSmith, observability, scoped tools and state management.
-- **Backend and data:** Python, TypeScript, SQL, FastAPI, NestJS, PostgreSQL/PostGIS, Pinecone and FAISS.
-- **Infrastructure:** AWS, GCP, Docker, Kubernetes, Terraform and CI/CD.
+![LangGraph](https://img.shields.io/badge/LangGraph-173B61?style=flat-square&logo=langchain&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-147D73?style=flat-square&logo=langchain&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-## Public repositories
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-- [ECCN trade-compliance RAG classifier](https://github.com/gajendrasharma-ai/ECCN-Trade-Compliance-RAG-Classification-System-)
-- [EdTech BI Copilot](https://github.com/gajendrasharma-ai/Edtech_BI_Copilot)
-- [Multi-agent content generation pipeline](https://github.com/gajendrasharma-ai/Multi-Agent-LinkedIn-Content-Generation-Pipeline)
+**What matters to me:** evaluation, observability, access control, state, recovery and cost. Tools are choices; outcomes are the measure.
 
-Portfolio: [gajendrasharma.com](https://gajendrasharma.com).
+## Explore my work
 
-## Writing & contact
+- [ECCN trade-compliance RAG](https://github.com/gajendrasharma-ai/ECCN-Trade-Compliance-RAG-Classification-System-) · Retrieval and classification
+- [EdTech BI Copilot](https://github.com/gajendrasharma-ai/Edtech_BI_Copilot) · Natural language to SQL and visual analysis
+- [Multi-agent workflow](https://github.com/gajendrasharma-ai/Multi-Agent-LinkedIn-Content-Generation-Pipeline) · Structured research, writing and critique
 
-I write about the production decisions behind reliable AI systems, including the [agent recovery experiment in TechFlows](https://medium.com/techflows/the-agent-stopped-at-10-30-the-receipt-arrived-at-10-31-c6c0e03891e2).
-
-[Portfolio](https://gajendrasharma.com) | [LinkedIn](https://www.linkedin.com/in/gajendrasharma-work/) | [Medium](https://medium.com/@gajendrasharmawork) | [Substack](https://substack.com/@gajendrasharma1)
+> **From my writing:** [The Agent Stopped at 10:30. The Receipt Arrived at 10:31.](https://medium.com/techflows/the-agent-stopped-at-10-30-the-receipt-arrived-at-10-31-c6c0e03891e2) · A runnable recovery experiment published in TechFlows.
