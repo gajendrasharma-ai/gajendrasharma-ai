@@ -17,7 +17,7 @@ I have 5+ years across AI and data systems. I design agentic AI, RAG and LLM-pow
 | | System | Outcome |
 | :---: | :--- | :--- |
 | 🌏 | **Mortal** · Geospatial market intelligence across 3.3M records | **4 hours → under 3 minutes** research turnaround |
-| 🎯 | **RoleLens** · Evidence-led hiring, governed skills and 90-day readiness | **20% → 12%** poor-hire rate |
+| 🎯 | **Confidential hiring decision system** · Role-specific competencies and evidence validation | Traceable shortlisting with human review |
 | 🛡️ | **Multimodal cosmetic AI** · Safety-gated analysis and clinician verification | **12% → 22%** add-to-cart rate |
 
 ## My architecture toolkit
