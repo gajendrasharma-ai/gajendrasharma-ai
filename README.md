@@ -2,11 +2,11 @@
 
 # Gajendra Sharma
 
-**AI Architect at BigStep Technologies**
+**AI Architect at BigStep Technologies | Corporate Trainer**
 
 *Building AI that holds up in production.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-173B61?style=for-the-badge&logo=vercel&logoColor=white)](https://gajendrasharma.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gajendrasharma-work/) [![Medium](https://img.shields.io/badge/Medium-20262D?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@gajendrasharmawork) [![Substack](https://img.shields.io/badge/Substack-A64619?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@gajendrasharma1)
+[![Portfolio](https://img.shields.io/badge/Portfolio-173B61?style=for-the-badge&logo=vercel&logoColor=white)](https://www.gajendrasharma.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gajendrasharma-work/) [![Medium](https://img.shields.io/badge/Medium-20262D?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@gajendrasharmawork) [![Substack](https://img.shields.io/badge/Substack-A64619?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@gajendrasharma1)
 
 </div>
 
